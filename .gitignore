@@ -4,3 +4,4 @@ venv/
 .env
 logs/
 assistant.log
+config.py
